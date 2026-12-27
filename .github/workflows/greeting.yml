@@ -13,26 +13,50 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout repository
+        uses: actions/checkout@v4
 
       - name: Update greeting
         run: |
-          HOUR=$(TZ=Asia/Kolkata date +%H)
+          python - <<'PY'
+          import datetime
+          import re
+          from pathlib import Path
+          from zoneinfo import ZoneInfo
 
-          if [ "$HOUR" -lt 12 ]; then
-            GREETING="🌅 Good Morning, Fellow Developer!"
-          elif [ "$HOUR" -lt 17 ]; then
-            GREETING="☀️ Good Afternoon, Fellow Developer!"
-          else
-            GREETING="🌙 Good Evening, Fellow Developer!"
-          fi
+          hour = datetime.datetime.now(
+              ZoneInfo("Asia/Kolkata")
+          ).hour
 
-          sed -i "s|<!-- GREETING_START -->.*<!-- GREETING_END -->|<!-- GREETING_START -->$GREETING<!-- GREETING_END -->|" README.md
+          if 5 <= hour < 12:
+              greeting = "🌅 Good Morning, Fellow Developer!"
+          elif 12 <= hour < 17:
+              greeting = "☀️ Good Afternoon, Fellow Developer!"
+          else:
+              greeting = "🌙 Good Evening, Fellow Developer!"
+
+          path = Path("README.md")
+          content = path.read_text(encoding="utf-8")
+
+          updated = re.sub(
+              r"<!-- GREETING_START -->.*?<!-- GREETING_END -->",
+              f"<!-- GREETING_START -->\n## {greeting}\n<!-- GREETING_END -->",
+              content,
+              flags=re.DOTALL
+          )
+
+          if updated == content:
+              raise SystemExit("Greeting markers not found or no change needed.")
+
+          path.write_text(updated, encoding="utf-8")
+
+          print("Greeting updated:", greeting)
+          PY
 
       - name: Commit changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add README.md
-          git diff --cached --quiet || git commit -m "Update greeting"
+          git diff --cached --quiet || git commit -m "Update dynamic greeting"
           git push
