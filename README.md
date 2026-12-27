@@ -7,7 +7,7 @@
 <br/>
 
 <!-- GREETING_START -->
-## 👋 Hello, Fellow Developer!
+## ☀️ Good Afternoon, Fellow Developer!
 <!-- GREETING_END -->
 
 ### Welcome to my corner of GitHub 🚀
