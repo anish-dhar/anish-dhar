@@ -1,0 +1,38 @@
+name: Update Dynamic Greeting
+
+on:
+  schedule:
+    - cron: "0 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-greeting:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Update greeting
+        run: |
+          HOUR=$(TZ=Asia/Kolkata date +%H)
+
+          if [ "$HOUR" -lt 12 ]; then
+            GREETING="🌅 Good Morning, Fellow Developer!"
+          elif [ "$HOUR" -lt 17 ]; then
+            GREETING="☀️ Good Afternoon, Fellow Developer!"
+          else
+            GREETING="🌙 Good Evening, Fellow Developer!"
+          fi
+
+          sed -i "s|<!-- GREETING_START -->.*<!-- GREETING_END -->|<!-- GREETING_START -->$GREETING<!-- GREETING_END -->|" README.md
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --cached --quiet || git commit -m "Update greeting"
+          git push
