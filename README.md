@@ -95,6 +95,14 @@ I enjoy turning ideas into working projects and continuously improving my develo
 </div>
 
 ---
+## 🏆 GitHub Trophies
+
+<div align="center">
+
+<img width="95%" src="https://github-profile-trophy.vercel.app/?username=anish-dhar&theme=algolia&no-frame=true&no-bg=true&margin-w=10&column=4" />
+
+</div>
+---
 
 ## 🐍 Contribution Activity
 
