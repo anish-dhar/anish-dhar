@@ -4,7 +4,38 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Hello%2C+World!+%F0%9F%91%8B;Building+practical+software+solutions;Exploring+Backend+%26+AI+Development;Always+learning.+Always+building."/>
 
+<br/>
+
+# 👋 Hello, Fellow Developer!
+
+### Welcome to my corner of GitHub 🚀
+
+I'm **Anish Dhar**, a Software Developer passionate about building, learning and exploring technology.
+
+💻 Backend Development &nbsp;·&nbsp; 🤖 AI/ML &nbsp;·&nbsp; ⚡ Software Engineering
+
 </div>
+
+---
+
+## 🖥️ Developer Dashboard
+
+<div align="center">
+
+| 💻 Currently Building | 📚 Currently Learning |
+|:---:|:---:|
+| Aethra Admin Panel | ASP.NET Core |
+| LocalStore | Backend Architecture |
+| AI Applications | Generative AI |
+
+| 🎯 Primary Focus | 🔭 Exploring |
+|:---:|:---:|
+| Software Engineering | System Design |
+| Database Management | Cloud Technologies |
+
+</div>
+
+> ⚡ First, solve the problem. Then, write the code.
 
 ---
 
@@ -48,7 +79,7 @@ I enjoy turning ideas into working projects and continuously improving my develo
 
 <img src="https://skillicons.dev/icons?i=spring,dotnet,react,html,css,bootstrap"/>
 
-### Databases & Tools
+### Databases & Development Tools
 
 <img src="https://skillicons.dev/icons?i=mysql,postgres,git,github,docker,vscode,visualstudio,idea"/>
 
@@ -88,20 +119,32 @@ I enjoy turning ideas into working projects and continuously improving my develo
 
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anish-dhar&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117"/>
 
-<br/>
+<br/><br/>
 
 <img width="75%" src="https://streak-stats.demolab.com?user=anish-dhar&theme=tokyonight&hide_border=true&background=0D1117"/>
 
 </div>
 
 ---
+
 ## 🏆 GitHub Trophies
 
 <div align="center">
 
-<img width="95%" src="https://github-profile-trophy.vercel.app/?username=anish-dhar&theme=algolia&no-frame=true&no-bg=true&margin-w=10&column=4" />
+<img width="95%" src="https://github-profile-trophy.vercel.app/?username=anish-dhar&theme=algolia&no-frame=true&no-bg=true&margin-w=10&column=4"/>
 
 </div>
+
+---
+
+## 👀 Profile Visitors
+
+<div align="center">
+
+<img src="https://komarev.com/ghpvc/?username=anish-dhar&label=PROFILE+VIEWS&color=8B5CF6&style=for-the-badge"/>
+
+</div>
+
 ---
 
 ## 🐍 Contribution Activity
